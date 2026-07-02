@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Ulang Tahun Sayang❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff4d88,#ff99c8,#ffd6e7);
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+text-align:center;
+color:white;
+padding:25px;
+max-width:700px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(10px);
+border-radius:25px;
+box-shadow:0 0 25px rgba(0,0,0,.2);
+animation:muncul 2s;
+}
+
+h1{
+font-size:42px;
+margin-bottom:20px;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:50px;
+background:#fff;
+color:#ff2e74;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#surprise{
+display:none;
+margin-top:25px;
+font-size:22px;
+animation:muncul 1s;
+}
+
+.heart{
+position:absolute;
+font-size:24px;
+animation:jatuh linear infinite;
+}
+
+@keyframes jatuh{
+0%{
+transform:translateY(-100px);
+opacity:0;
+}
+100%{
+transform:translateY(110vh);
+opacity:1;
+}
+}
+
+@keyframes muncul{
+from{
+opacity:0;
+transform:scale(.8);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>🎉 Selamat Ulang Tahun Sayang ❤️</h1>
+
+<p>
+Hari ini adalah hari yang sangat spesial karena dunia pernah menghadirkan seseorang sebaik dan seindah dirimu.
+
+Semoga panjang umur, sehat selalu, dimudahkan segala urusan, dan semua impianmu segera terwujud.
+
+Terima kasih sudah menjadi bagian terindah dalam hidupku. Aku berharap kita bisa terus bersama melewati setiap cerita yang akan datang.
+
+Aku sayang kamu, hari ini, besok, dan selamanya. ❤️
+</p>
+
+<button onclick="bukaHadiah()">Klik Hadiah 🎁</button>
+
+<div id="surprise">
+💖 Aku Mencintaimu Lebih Dari Kata-Kata 💖
+<br><br>
+❤️ Happy Birthday My Love ❤️
+</div>
+
+</div>
+
+<script>
+function bukaHadiah(){
+document.getElementById("surprise").style.display="block";
+}
+
+function hati(){
+const h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*25)+"px";
+h.style.animationDuration=(4+Math.random()*5)+"s";
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},9000);
+}
+
+setInterval(hati,250);
+</script>
+
+</body>
+</html>
